@@ -15,8 +15,7 @@ public class Lobby
     private LobbyVisibility _visibility;
     public LobbyVisibility Visibility => _visibility;
 
-    private int _maxMembers;
-    public int MaxMembers => _maxMembers;
+    public int MaxMembers { get; private set; }
 
     public Lobby(ulong id, ulong owner)
     {
@@ -52,7 +51,7 @@ public class Lobby
 
     public void SetMaxMembers(int maxMembers)
     {
-        _maxMembers = maxMembers;
+        MaxMembers = maxMembers;
     }
 
     public void SetLobbyOwner(ulong owner)
